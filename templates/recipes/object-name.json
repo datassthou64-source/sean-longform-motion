@@ -1,0 +1,23 @@
+{
+ "_use": "He introduces a real object: book, artifact, coin.",
+ "_change": "start (a few words before the name), img, look (book, cutout or photo), box, title, at, lines, credit.",
+ "_keep": "Lands in the centre, eases left, the name appears when it is clear. The build does this; add no other movement. Leave at least 0.8 s between start and at.",
+ "type": "facts",
+ "start": "the book is",
+ "look": "book",
+ "img": "img/1890-1.jpg",
+ "box": [
+  420,
+  672
+ ],
+ "title": "The Golden Bough",
+ "at": "golden bough",
+ "size": 96,
+ "credit": "The Golden Bough, first edition cover, 1890, Royal College of Physicians of Edinburgh, Internet Archive, public domain",
+ "lines": [
+  {
+   "at": "published in",
+   "text": "Published in 1890"
+  }
+ ]
+}

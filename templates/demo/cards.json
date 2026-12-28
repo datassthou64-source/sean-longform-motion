@@ -1,0 +1,421 @@
+{
+ "duration": 60.63,
+ "words": "words.json",
+ "cards": [
+  {
+   "type": "scene",
+   "start": 0,
+   "layers": [
+    {
+     "img": "img/lake.png",
+     "box": [
+      960,
+      620,
+      410
+     ],
+     "draw": {
+      "at": 0.0,
+      "dur": 1.6
+     },
+     "dim": {
+      "at": 4.6,
+      "to": 0.35
+     }
+    },
+    {
+     "img": "img/ground.png",
+     "box": [
+      960,
+      865,
+      290
+     ],
+     "draw": {
+      "at": "a sacred",
+      "dur": 1.2
+     },
+     "dim": {
+      "at": 4.6,
+      "to": 0.5
+     }
+    },
+    {
+     "poses": [
+      {
+       "img": "img/walk-1.png",
+       "at": 4.62
+      },
+      {
+       "img": "img/walk-2.png",
+       "at": 4.92
+      },
+      {
+       "img": "img/walk-3.png",
+       "at": 5.22
+      },
+      {
+       "img": "img/walk-4.png",
+       "at": 5.52
+      },
+      {
+       "img": "img/walk-1.png",
+       "at": 5.82
+      }
+     ],
+     "box": [
+      850,
+      825,
+      520
+     ],
+     "at": 4.62,
+     "until": 6.12,
+     "move": {
+      "from": -500,
+      "at": 4.62,
+      "dur": 1.5,
+      "ease": "none"
+     }
+    },
+    {
+     "poses": [
+      {
+       "img": "img/turn-1.png",
+       "at": 6.12
+      },
+      {
+       "img": "img/turn-2.png",
+       "at": 6.32
+      }
+     ],
+     "box": [
+      912,
+      825,
+      590
+     ],
+     "at": 6.12,
+     "until": 6.52
+    },
+    {
+     "poses": [
+      {
+       "img": "img/sword-1.png",
+       "at": 6.52
+      },
+      {
+       "img": "img/sword-2.png",
+       "at": 6.68
+      },
+      {
+       "img": "img/sword-3.png",
+       "at": 6.86
+      },
+      {
+       "img": "img/sword-4.png",
+       "at": 7.06
+      }
+     ],
+     "box": [
+      950,
+      825,
+      612
+     ],
+     "at": 6.52
+    },
+    {
+     "img": "img/tree-a.png",
+     "box": [
+      390,
+      830,
+      770
+     ],
+     "draw": {
+      "at": "a sacred",
+      "dur": 1.5
+     },
+     "dim": {
+      "at": 5.2,
+      "to": 0.5
+     }
+    },
+    {
+     "img": "img/tree-b.png",
+     "box": [
+      1540,
+      830,
+      770
+     ],
+     "draw": {
+      "at": 2.85,
+      "dur": 1.5
+     },
+     "dim": {
+      "at": 5.2,
+      "to": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "start": "the book is",
+   "look": "book",
+   "img": "img/1890-1.jpg",
+   "box": [
+    420,
+    672
+   ],
+   "title": "The Golden Bough",
+   "at": "golden bough",
+   "size": 96,
+   "credit": "The Golden Bough, first edition cover, 1890, Royal College of Physicians of Edinburgh, Internet Archive, public domain",
+   "lines": [
+    {
+     "at": "published in",
+     "text": "Published in 1890"
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "start": "the author is",
+   "img": "img/frazer.jpg",
+   "box": [
+    500,
+    625
+   ],
+   "title": "James George Frazer",
+   "at": "james george",
+   "size": 88,
+   "credit": "James George Frazer, contemporary photograph, Wikimedia Commons · public domain",
+   "lines": [
+    {
+     "at": "a scottish",
+     "text": "A Scottish anthropologist"
+    }
+   ]
+  },
+  {
+   "type": "growth",
+   "start": "the first edition",
+   "title": "The Golden Bough",
+   "stages": [
+    {
+     "at": "the first edition",
+     "n": 2,
+     "text": "Two volumes",
+     "imgs": [
+      "img/1890-1.jpg",
+      "img/1890-2.jpg"
+     ]
+    },
+    {
+     "at": "it grew to three",
+     "n": 3,
+     "text": "Three volumes",
+     "imgs": [
+      "img/1900-1.jpg",
+      "img/1900-2.jpg",
+      "img/1900-3.jpg"
+     ]
+    },
+    {
+     "at": "it grew to a",
+     "n": 12,
+     "text": "12-volume set",
+     "sub": "Took a decade to publish",
+     "sub_at": "took a decade",
+     "imgs": [
+      "img/set-01.jpg",
+      "img/set-02.jpg",
+      "img/set-03.jpg",
+      "img/set-04.jpg",
+      "img/set-05.jpg",
+      "img/set-06.jpg",
+      "img/set-07.jpg",
+      "img/set-08.jpg",
+      "img/set-09.jpg",
+      "img/set-10.jpg",
+      "img/set-11.jpg",
+      "img/set-12.jpg"
+     ]
+    }
+   ],
+   "at": "the first edition",
+   "cover": [
+    180,
+    288
+   ],
+   "overlap": 40,
+   "credit": "The Golden Bough, 1890 covers (Royal College of Physicians of Edinburgh; Cornell University), 1900 title pages (University of Toronto), 12-volume set (Royal College of Physicians, London), Internet Archive, public domain"
+  },
+  {
+   "type": "scene",
+   "start": "this is the rex",
+   "title": "Rex Nemorensis",
+   "at": "rex",
+   "centre": 620,
+   "lines": [
+    {
+     "at": "the king of",
+     "text": "The king of the wood"
+    }
+   ],
+   "layers": [
+    {
+     "img": "img/tree-a.png",
+     "box": [
+      720,
+      830,
+      790
+     ],
+     "opacity": 0.5
+    },
+    {
+     "poses": [
+      {
+       "img": "img/rest-1.png"
+      },
+      {
+       "img": "img/rest-2.png",
+       "at": 26.3
+      },
+      {
+       "img": "img/rest-3.png",
+       "at": 26.55
+      },
+      {
+       "img": "img/rest-4.png",
+       "at": 26.85
+      }
+     ],
+     "box": [
+      500,
+      840,
+      640
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "start": "and to become",
+   "title": "To become the next king",
+   "at": "to become",
+   "items": [
+    {
+     "at": "pluck the golden",
+     "text": "Pluck the golden bough from the sacred tree"
+    },
+    {
+     "at": "fight the sitting",
+     "text": "Fight the sitting king and kill him"
+    }
+   ]
+  },
+  {
+   "type": "place",
+   "start": "and at the temple",
+   "title": "An island temple in Egypt",
+   "at": "an island",
+   "map": {
+    "data": "img/egypt.json",
+    "point": [
+     32.884,
+     24.025
+    ],
+    "at": "in filie",
+    "text": "Philae",
+    "wide": 100,
+    "dur": 2.2
+   },
+   "visual": {
+    "img": "img/relief.png",
+    "at": "a relief",
+    "dur": 1.1,
+    "box": [
+     650,
+     290,
+     780
+    ],
+    "grain": {
+     "at": "the ears",
+     "x": [
+      0.93,
+      0.26
+     ],
+     "count": 28,
+     "below": 0.3,
+     "top": 0.3,
+     "stagger": 0.06
+    }
+   },
+   "points": [
+    {
+     "at": "osiris",
+     "text": "Osiris",
+     "point": [
+      0.72,
+      0.65
+     ],
+     "label_y": 0.66
+    },
+    {
+     "at": "ears of",
+     "text": "Ears of grain",
+     "sub": "Sprouting from his body",
+     "point": [
+      0.9,
+      0.36
+     ],
+     "label_y": 0.42
+    }
+   ],
+   "credit": "Philae scene redrawn from the engraving in E. A. Wallis Budge, Egyptian Ideas of the Future Life (public domain) · Map: Natural Earth"
+  },
+  {
+   "type": "quote",
+   "start": "he is the one",
+   "source": "The inscription at Philae",
+   "source_at": "he is the one",
+   "parts": [
+    {
+     "at": "he is the one",
+     "text": "“He is the one who springs forth"
+    },
+    {
+     "at": "from the returning",
+     "text": "from the returning waters.”"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "start": "already running",
+   "title": "Already running in the ancient world",
+   "at": "already running",
+   "w": 380,
+   "credit": "Osiris: Cleveland Museum of Art, CC0 · Dionysus: Zde, CC BY-SA 4.0 · Attis: Carole Raddato, CC BY-SA 2.0 · So-called Adonis: Yair Haklai, CC BY-SA 4.0",
+   "items": [
+    {
+     "at": "osiris",
+     "text": "Osiris",
+     "img": "img/osiris.jpg"
+    },
+    {
+     "at": "dionysus",
+     "text": "Dionysus",
+     "img": "img/dionysus.jpg"
+    },
+    {
+     "at": "addis",
+     "text": "Attis",
+     "img": "img/attis.jpg"
+    },
+    {
+     "at": "adonis",
+     "text": "Adonis",
+     "img": "img/adonis.jpg"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "_use": "He describes a flat world, something passing through it, and rising above it to see it.",
+ "_change": "start, texts. Cut it after the sphere (+11) or start at the lift (+11) if he only says one half; then put the values the shot starts with in set.",
+ "_keep": "One unbroken shot. The line in the panel is calculated from the sphere, so only move sz. Sheet draws after the camera has pulled back.",
+ "type": "geo",
+ "start": "a flat world",
+ "title": "Flatland, the sphere, the view from above",
+ "set": {
+  "el": 89.9,
+  "az": 0,
+  "k": 330,
+  "tx": -2.3,
+  "ty": -0.4,
+  "cx": 960,
+  "cy": 440,
+  "qs": 1.5
+ },
+ "moves": [
+  [
+   "sq",
+   1,
+   "+0.05",
+   0.8,
+   "sine.inOut"
+  ],
+  [
+   "eye",
+   1,
+   "+0.95",
+   0.3,
+   "power2.out"
+  ],
+  [
+   "sheet",
+   1,
+   "+2.7",
+   1.0,
+   "sine.inOut"
+  ],
+  [
+   "el",
+   27,
+   "+1.95",
+   1.5,
+   "sine.inOut"
+  ],
+  [
+   "az",
+   -25,
+   "+1.95",
+   1.5,
+   "sine.inOut"
+  ],
+  [
+   "k",
+   142,
+   "+1.95",
+   1.5,
+   "sine.inOut"
+  ],
+  [
+   "tx",
+   0,
+   "+1.95",
+   1.5,
+   "sine.inOut"
+  ],
+  [
+   "ty",
+   0,
+   "+1.95",
+   1.5,
+   "sine.inOut"
+  ],
+  [
+   "cy",
+   520,
+   "+1.95",
+   1.5,
+   "sine.inOut"
+  ],
+  [
+   "sph",
+   1,
+   "+3.9",
+   0.8,
+   "sine.inOut"
+  ],
+  [
+   "sz",
+   -0.85,
+   "+4.73",
+   1.35
+  ],
+  [
+   "cx",
+   655,
+   "+6.32",
+   0.75
+  ],
+  [
+   "k",
+   113,
+   "+6.32",
+   0.75
+  ],
+  [
+   "panel",
+   1,
+   "+6.8",
+   0.5,
+   "sine.inOut"
+  ],
+  [
+   "sight",
+   1,
+   "+7.05",
+   0.5,
+   "sine.inOut"
+  ],
+  [
+   "line",
+   1,
+   "+7.6",
+   0.3,
+   "power2.out"
+  ],
+  [
+   "sz",
+   0,
+   "+8.1",
+   0.75
+  ],
+  [
+   "sz",
+   1.32,
+   "+8.9",
+   0.85
+  ],
+  [
+   "sight",
+   0,
+   "+9.6",
+   0.15,
+   "none"
+  ],
+  [
+   "sz",
+   2.35,
+   "+9.76",
+   0.55
+  ],
+  [
+   "look",
+   1,
+   "+10.12",
+   0.55,
+   "sine.inOut"
+  ],
+  [
+   "panel",
+   0,
+   "+11.15",
+   0.3
+  ],
+  [
+   "look",
+   0,
+   "+11.15",
+   0.2
+  ],
+  [
+   "sz",
+   3.4,
+   "+11.2",
+   0.6,
+   "power2.in"
+  ],
+  [
+   "sphO",
+   0,
+   "+11.35",
+   0.45
+  ],
+  [
+   "world",
+   1,
+   "+16.5",
+   0.9,
+   "sine.inOut"
+  ],
+  [
+   "lift",
+   1,
+   "+17.55",
+   0.1,
+   "none"
+  ],
+  [
+   "qz",
+   2.3,
+   "+17.6",
+   1.0
+  ],
+  [
+   "cone",
+   1,
+   "+18.38",
+   0.45
+  ],
+  [
+   "lit",
+   1,
+   "+18.65",
+   0.5
+  ]
+ ],
+ "texts": [
+  {
+   "text": "What the square sees",
+   "at": "+6.82",
+   "box": [
+    1255,
+    322,
+    560
+   ],
+   "size": 46,
+   "out": "+11.15"
+  },
+  {
+   "text": "From above",
+   "at": "+11.72",
+   "box": [
+    1225,
+    350,
+    600
+   ],
+   "size": 84
+  },
+  {
+   "text": "A flat world shows its whole shape from one level up",
+   "at": "+13.5",
+   "box": [
+    1225,
+    462,
+    560
+   ],
+   "size": 44,
+   "cls": "fact"
+  }
+ ]
+}

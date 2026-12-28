@@ -1,0 +1,96 @@
+{
+ "_use": "He gives a number and says what it is made of.",
+ "_change": "start, texts, marks, layers.",
+ "_keep": "The number first, then each part on its own words.",
+ "type": "marks",
+ "start": "there are four",
+ "title": "Four dimensions measured",
+ "marks": [
+  {
+   "at": "+2.7",
+   "dur": 0.45,
+   "stagger": 0.22,
+   "w": 8,
+   "arrows": [
+    [
+     900,
+     590,
+     300,
+     60
+    ],
+    [
+     900,
+     590,
+     -210,
+     110
+    ],
+    [
+     900,
+     590,
+     0,
+     -330
+    ]
+   ]
+  }
+ ],
+ "layers": [
+  {
+   "img": "img/clock.png",
+   "box": [
+    1500,
+    650,
+    360
+   ],
+   "draw": {
+    "at": "+3.55",
+    "dur": 0.8
+   }
+  }
+ ],
+ "texts": [
+  {
+   "text": "Measured by physics",
+   "at": "+0.0",
+   "box": [
+    160,
+    110,
+    1600
+   ],
+   "size": 76,
+   "align": "center"
+  },
+  {
+   "text": "4",
+   "at": "+1.65",
+   "box": [
+    180,
+    250,
+    420
+   ],
+   "size": 420,
+   "align": "center"
+  },
+  {
+   "text": "Three of space",
+   "at": "+2.76",
+   "box": [
+    680,
+    735,
+    500
+   ],
+   "size": 46,
+   "align": "center"
+  },
+  {
+   "text": "One of time",
+   "at": "+3.62",
+   "box": [
+    1250,
+    735,
+    500
+   ],
+   "size": 46,
+   "align": "center"
+  }
+ ]
+}

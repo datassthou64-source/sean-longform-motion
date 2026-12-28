@@ -1,0 +1,8 @@
+.venv/
+.cache/
+.selftest/
+__pycache__/
+.DS_Store
+node_modules/
+# licensed headline font: stays on your machine
+assets/fonts/Headline.*

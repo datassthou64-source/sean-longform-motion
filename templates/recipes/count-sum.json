@@ -1,0 +1,137 @@
+{
+ "_use": "He adds numbers up.",
+ "_change": "start, texts, marks: one mark per counted thing.",
+ "_keep": "One mark per thing under each number; the added part in gold. Hold the total 2 s. If he does not say the total, say so.",
+ "type": "marks",
+ "start": "and six more",
+ "title": "4 + 6 = 10",
+ "marks": [
+  {
+   "at": "+0.06",
+   "dur": 0.35,
+   "stagger": 0.08,
+   "w": 7,
+   "arrows": [
+    [
+     252,
+     742,
+     0,
+     -92
+    ],
+    [
+     318,
+     742,
+     0,
+     -92
+    ],
+    [
+     384,
+     742,
+     0,
+     -92
+    ]
+   ],
+   "paths": [
+    "M474 652a44 44 0 1 1 -.1 0",
+    "M474 668V696L496 710"
+   ]
+  },
+  {
+   "at": "+1.76",
+   "dur": 0.4,
+   "stagger": 0.11,
+   "w": 6,
+   "gold": true,
+   "coils": [
+    [
+     790,
+     696,
+     28
+    ],
+    [
+     858,
+     696,
+     28
+    ],
+    [
+     926,
+     696,
+     28
+    ],
+    [
+     994,
+     696,
+     28
+    ],
+    [
+     1062,
+     696,
+     28
+    ],
+    [
+     1130,
+     696,
+     28
+    ]
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "String theory",
+   "at": "+0.25",
+   "box": [
+    160,
+    110,
+    1600
+   ],
+   "size": 76,
+   "align": "center"
+  },
+  {
+   "text": "4",
+   "at": "+0.02",
+   "box": [
+    183,
+    285,
+    360
+   ],
+   "size": 340,
+   "align": "center"
+  },
+  {
+   "text": "+ 6",
+   "at": "+1.73",
+   "box": [
+    700,
+    285,
+    520
+   ],
+   "size": 340,
+   "align": "center",
+   "style": "color:#C8A050;"
+  },
+  {
+   "text": "= 10",
+   "at": "+2.56",
+   "box": [
+    1250,
+    285,
+    600
+   ],
+   "size": 340,
+   "align": "center"
+  },
+  {
+   "text": "dimensions",
+   "at": "+2.71",
+   "box": [
+    1250,
+    668,
+    600
+   ],
+   "size": 46,
+   "align": "center"
+  }
+ ]
+}

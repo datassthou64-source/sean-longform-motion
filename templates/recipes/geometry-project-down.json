@@ -1,0 +1,152 @@
+{
+ "_use": "He says a higher dimension makes or projects the lower ones.",
+ "_change": "start, texts.",
+ "_keep": "Seen flat from above first, then the camera tilts so the square turns out to be a cube. Rays before what they make.",
+ "type": "geo",
+ "start": "from the top",
+ "title": "From the top",
+ "set": {
+  "el": 89.9,
+  "az": 0,
+  "k": 250,
+  "tz": 3.0,
+  "cx": 640,
+  "cy": 440,
+  "cs": 1.6,
+  "cz": 1.4,
+  "hx": 3.4,
+  "hy": 2.6
+ },
+ "moves": [
+  [
+   "cube",
+   1,
+   "+0.02",
+   0.7,
+   "sine.inOut"
+  ],
+  [
+   "sheet",
+   1,
+   "+5.66",
+   0.9,
+   "sine.inOut"
+  ],
+  [
+   "el",
+   66,
+   "+3.19",
+   0.9
+  ],
+  [
+   "az",
+   -10,
+   "+3.19",
+   0.9
+  ],
+  [
+   "el",
+   27,
+   "+4.56",
+   1.4,
+   "sine.inOut"
+  ],
+  [
+   "az",
+   -25,
+   "+4.56",
+   1.4,
+   "sine.inOut"
+  ],
+  [
+   "k",
+   126,
+   "+4.56",
+   1.4,
+   "sine.inOut"
+  ],
+  [
+   "tz",
+   1.1,
+   "+4.56",
+   1.4,
+   "sine.inOut"
+  ],
+  [
+   "rays",
+   1,
+   "+7.01",
+   0.5,
+   "sine.inOut"
+  ],
+  [
+   "psq",
+   1,
+   "+7.48",
+   0.35,
+   "sine.inOut"
+  ],
+  [
+   "pray",
+   1,
+   "+7.81",
+   0.25,
+   "sine.inOut"
+  ],
+  [
+   "pline",
+   1,
+   "+8.06",
+   0.25,
+   "sine.inOut"
+  ],
+  [
+   "pray2",
+   1,
+   "+8.31",
+   0.25,
+   "sine.inOut"
+  ],
+  [
+   "ppt",
+   1,
+   "+8.56",
+   0.2,
+   "power2.out"
+  ]
+ ],
+ "texts": [
+  {
+   "text": "From the top",
+   "at": "+0.16",
+   "box": [
+    1180,
+    320,
+    660
+   ],
+   "size": 84
+  },
+  {
+   "text": "A cube casts a square,",
+   "at": "+3.19",
+   "box": [
+    1180,
+    432,
+    640
+   ],
+   "size": 44,
+   "cls": "fact"
+  },
+  {
+   "text": "then a line, then a point",
+   "at": "+7.51",
+   "box": [
+    1180,
+    492,
+    640
+   ],
+   "size": 44,
+   "cls": "fact"
+  }
+ ]
+}

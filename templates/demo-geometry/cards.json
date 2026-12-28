@@ -1,0 +1,848 @@
+{
+ "duration": 66.733,
+ "words": "words.json",
+ "cards": [
+  {
+   "type": "facts",
+   "start": 0.0,
+   "look": "book",
+   "img": "img/flatland.jpg",
+   "box": [
+    560,
+    690
+   ],
+   "title": "Edwin Abbott",
+   "at": 2.04,
+   "size": 96,
+   "credit": "Flatland, first edition cover, 1884, Houghton Library, Harvard University, Wikimedia Commons, public domain",
+   "lines": [
+    {
+     "at": 2.3,
+     "text": "An English schoolmaster"
+    },
+    {
+     "at": 3.55,
+     "text": "Flatland, 1884",
+     "strong": true
+    }
+   ]
+  },
+  {
+   "type": "geo",
+   "start": 4.6,
+   "title": "Flatland, the sphere, the view from above",
+   "set": {
+    "el": 89.9,
+    "az": 0,
+    "k": 330,
+    "tx": -2.3,
+    "ty": -0.4,
+    "cx": 960,
+    "cy": 440,
+    "qs": 1.5
+   },
+   "moves": [
+    [
+     "sq",
+     1,
+     4.65,
+     0.8,
+     "sine.inOut"
+    ],
+    [
+     "eye",
+     1,
+     5.55,
+     0.3,
+     "power2.out"
+    ],
+    [
+     "sheet",
+     1,
+     7.3,
+     1.0,
+     "sine.inOut"
+    ],
+    [
+     "el",
+     27,
+     6.55,
+     1.5,
+     "sine.inOut"
+    ],
+    [
+     "az",
+     -25,
+     6.55,
+     1.5,
+     "sine.inOut"
+    ],
+    [
+     "k",
+     142,
+     6.55,
+     1.5,
+     "sine.inOut"
+    ],
+    [
+     "tx",
+     0,
+     6.55,
+     1.5,
+     "sine.inOut"
+    ],
+    [
+     "ty",
+     0,
+     6.55,
+     1.5,
+     "sine.inOut"
+    ],
+    [
+     "cy",
+     520,
+     6.55,
+     1.5,
+     "sine.inOut"
+    ],
+    [
+     "sph",
+     1,
+     8.5,
+     0.8,
+     "sine.inOut"
+    ],
+    [
+     "sz",
+     -0.85,
+     9.33,
+     1.35
+    ],
+    [
+     "cx",
+     655,
+     10.92,
+     0.75
+    ],
+    [
+     "k",
+     113,
+     10.92,
+     0.75
+    ],
+    [
+     "panel",
+     1,
+     11.4,
+     0.5,
+     "sine.inOut"
+    ],
+    [
+     "sight",
+     1,
+     11.65,
+     0.5,
+     "sine.inOut"
+    ],
+    [
+     "line",
+     1,
+     12.2,
+     0.3,
+     "power2.out"
+    ],
+    [
+     "sz",
+     0,
+     12.7,
+     0.75
+    ],
+    [
+     "sz",
+     1.32,
+     13.5,
+     0.85
+    ],
+    [
+     "sight",
+     0,
+     14.2,
+     0.15,
+     "none"
+    ],
+    [
+     "sz",
+     2.35,
+     14.36,
+     0.55
+    ],
+    [
+     "look",
+     1,
+     14.72,
+     0.55,
+     "sine.inOut"
+    ],
+    [
+     "panel",
+     0,
+     15.75,
+     0.3
+    ],
+    [
+     "look",
+     0,
+     15.75,
+     0.2
+    ],
+    [
+     "sz",
+     3.4,
+     15.8,
+     0.6,
+     "power2.in"
+    ],
+    [
+     "sphO",
+     0,
+     15.95,
+     0.45
+    ],
+    [
+     "world",
+     1,
+     21.1,
+     0.9,
+     "sine.inOut"
+    ],
+    [
+     "lift",
+     1,
+     22.15,
+     0.1,
+     "none"
+    ],
+    [
+     "qz",
+     2.3,
+     22.2,
+     1.0
+    ],
+    [
+     "cone",
+     1,
+     22.98,
+     0.45
+    ],
+    [
+     "lit",
+     1,
+     23.25,
+     0.5
+    ]
+   ],
+   "texts": [
+    {
+     "text": "What the square sees",
+     "at": 11.42,
+     "box": [
+      1255,
+      322,
+      560
+     ],
+     "size": 46,
+     "out": 15.75
+    },
+    {
+     "text": "From above",
+     "at": 16.32,
+     "box": [
+      1225,
+      350,
+      600
+     ],
+     "size": 84
+    },
+    {
+     "text": "A flat world shows its whole shape from one level up",
+     "at": 18.1,
+     "box": [
+      1225,
+      462,
+      560
+     ],
+     "size": 44,
+     "cls": "fact"
+    }
+   ]
+  },
+  {
+   "type": "geo",
+   "start": 24.94,
+   "title": "From the top",
+   "set": {
+    "el": 89.9,
+    "az": 0,
+    "k": 250,
+    "tz": 3.0,
+    "cx": 640,
+    "cy": 440,
+    "cs": 1.6,
+    "cz": 1.4,
+    "hx": 3.4,
+    "hy": 2.6
+   },
+   "moves": [
+    [
+     "cube",
+     1,
+     24.96,
+     0.7,
+     "sine.inOut"
+    ],
+    [
+     "sheet",
+     1,
+     30.6,
+     0.9,
+     "sine.inOut"
+    ],
+    [
+     "el",
+     66,
+     28.13,
+     0.9
+    ],
+    [
+     "az",
+     -10,
+     28.13,
+     0.9
+    ],
+    [
+     "el",
+     27,
+     29.5,
+     1.4,
+     "sine.inOut"
+    ],
+    [
+     "az",
+     -25,
+     29.5,
+     1.4,
+     "sine.inOut"
+    ],
+    [
+     "k",
+     126,
+     29.5,
+     1.4,
+     "sine.inOut"
+    ],
+    [
+     "tz",
+     1.1,
+     29.5,
+     1.4,
+     "sine.inOut"
+    ],
+    [
+     "rays",
+     1,
+     31.95,
+     0.5,
+     "sine.inOut"
+    ],
+    [
+     "psq",
+     1,
+     32.42,
+     0.35,
+     "sine.inOut"
+    ],
+    [
+     "pray",
+     1,
+     32.75,
+     0.25,
+     "sine.inOut"
+    ],
+    [
+     "pline",
+     1,
+     33.0,
+     0.25,
+     "sine.inOut"
+    ],
+    [
+     "pray2",
+     1,
+     33.25,
+     0.25,
+     "sine.inOut"
+    ],
+    [
+     "ppt",
+     1,
+     33.5,
+     0.2,
+     "power2.out"
+    ]
+   ],
+   "texts": [
+    {
+     "text": "From the top",
+     "at": 25.1,
+     "box": [
+      1180,
+      320,
+      660
+     ],
+     "size": 84
+    },
+    {
+     "text": "A cube casts a square,",
+     "at": 28.13,
+     "box": [
+      1180,
+      432,
+      640
+     ],
+     "size": 44,
+     "cls": "fact"
+    },
+    {
+     "text": "then a line, then a point",
+     "at": 32.45,
+     "box": [
+      1180,
+      492,
+      640
+     ],
+     "size": 44,
+     "cls": "fact"
+    }
+   ]
+  },
+  {
+   "type": "geo",
+   "start": 35.04,
+   "title": "Standing in the fourth",
+   "set": {
+    "el": 11,
+    "az": 0,
+    "k": 100,
+    "cx": 1050,
+    "cy": 824,
+    "hx": 6.6,
+    "hy": 1.7,
+    "grid": 0,
+    "h2": 3.82,
+    "bx": 1050,
+    "b0": 34,
+    "b1": 553
+   },
+   "moves": [
+    [
+     "sheet",
+     1,
+     35.06,
+     0.8,
+     "sine.inOut"
+    ],
+    [
+     "sheet2",
+     1,
+     40.0,
+     0.7,
+     "sine.inOut"
+    ],
+    [
+     "beam",
+     1,
+     48.4,
+     1.1,
+     "sine.inOut"
+    ]
+   ],
+   "layers": [
+    {
+     "img": "img/room.png",
+     "box": [
+      640,
+      824,
+      330
+     ],
+     "draw": {
+      "at": 36.7,
+      "dur": 1.0
+     },
+     "dim": {
+      "at": 42.75,
+      "to": 0
+     }
+    },
+    {
+     "img": "img/bankcard.png",
+     "box": [
+      1040,
+      824,
+      250
+     ],
+     "draw": {
+      "at": 37.75,
+      "dur": 0.95
+     },
+     "dim": {
+      "at": 42.75,
+      "to": 0
+     }
+    },
+    {
+     "img": "img/couple.png",
+     "box": [
+      1430,
+      824,
+      330
+     ],
+     "draw": {
+      "at": 39.0,
+      "dur": 1.0
+     },
+     "dim": {
+      "at": 42.75,
+      "to": 0
+     }
+    },
+    {
+     "img": "img/house.png",
+     "box": [
+      1050,
+      824,
+      270
+     ],
+     "draw": {
+      "at": 45.45,
+      "dur": 0.9
+     }
+    },
+    {
+     "img": "img/house-gold.png",
+     "box": [
+      1050,
+      824,
+      270
+     ],
+     "draw": {
+      "at": 49.05,
+      "dur": 1.3
+     }
+    },
+    {
+     "img": "img/person-1.png",
+     "box": [
+      1050,
+      450,
+      362
+     ],
+     "draw": {
+      "at": 40.35,
+      "dur": 0.9
+     },
+     "until": 47.95
+    },
+    {
+     "poses": [
+      {
+       "img": "img/person-2.png",
+       "at": 47.95
+      },
+      {
+       "img": "img/person-3.png",
+       "at": 48.15
+      },
+      {
+       "img": "img/person-4.png",
+       "at": 48.4
+      }
+     ],
+     "box": [
+      1050,
+      450,
+      362
+     ],
+     "at": 47.95
+    }
+   ],
+   "texts": [
+    {
+     "text": "The third dimension",
+     "at": 35.73,
+     "box": [
+      110,
+      758,
+      300
+     ],
+     "size": 40
+    },
+    {
+     "text": "The fourth",
+     "at": 41.07,
+     "box": [
+      110,
+      404,
+      300
+     ],
+     "size": 40
+    }
+   ]
+  },
+  {
+   "type": "marks",
+   "start": 52.4,
+   "title": "Four dimensions measured",
+   "marks": [
+    {
+     "at": 55.1,
+     "dur": 0.45,
+     "stagger": 0.22,
+     "w": 8,
+     "arrows": [
+      [
+       900,
+       590,
+       300,
+       60
+      ],
+      [
+       900,
+       590,
+       -210,
+       110
+      ],
+      [
+       900,
+       590,
+       0,
+       -330
+      ]
+     ]
+    }
+   ],
+   "layers": [
+    {
+     "img": "img/clock.png",
+     "box": [
+      1500,
+      650,
+      360
+     ],
+     "draw": {
+      "at": 55.95,
+      "dur": 0.8
+     }
+    }
+   ],
+   "texts": [
+    {
+     "text": "Measured by physics",
+     "at": 52.4,
+     "box": [
+      160,
+      110,
+      1600
+     ],
+     "size": 76,
+     "align": "center"
+    },
+    {
+     "text": "4",
+     "at": 54.05,
+     "box": [
+      180,
+      250,
+      420
+     ],
+     "size": 420,
+     "align": "center"
+    },
+    {
+     "text": "Three of space",
+     "at": 55.16,
+     "box": [
+      680,
+      735,
+      500
+     ],
+     "size": 46,
+     "align": "center"
+    },
+    {
+     "text": "One of time",
+     "at": 56.02,
+     "box": [
+      1250,
+      735,
+      500
+     ],
+     "size": 46,
+     "align": "center"
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "start": 57.55,
+   "img": "img/kaluza.jpg",
+   "box": [
+    500,
+    608
+   ],
+   "title": "Theodor Kaluza",
+   "at": 58.61,
+   "size": 88,
+   "credit": "Theodor Kaluza, photograph, unknown author, MacTutor / Wikimedia Commons, listed as public domain",
+   "lines": [
+    {
+     "at": 59.6,
+     "text": "Proposed a fifth in 1921"
+    }
+   ]
+  },
+  {
+   "type": "marks",
+   "start": 61.64,
+   "title": "4 + 6 = 10",
+   "marks": [
+    {
+     "at": 61.7,
+     "dur": 0.35,
+     "stagger": 0.08,
+     "w": 7,
+     "arrows": [
+      [
+       252,
+       742,
+       0,
+       -92
+      ],
+      [
+       318,
+       742,
+       0,
+       -92
+      ],
+      [
+       384,
+       742,
+       0,
+       -92
+      ]
+     ],
+     "paths": [
+      "M474 652a44 44 0 1 1 -.1 0",
+      "M474 668V696L496 710"
+     ]
+    },
+    {
+     "at": 63.4,
+     "dur": 0.4,
+     "stagger": 0.11,
+     "w": 6,
+     "gold": true,
+     "coils": [
+      [
+       790,
+       696,
+       28
+      ],
+      [
+       858,
+       696,
+       28
+      ],
+      [
+       926,
+       696,
+       28
+      ],
+      [
+       994,
+       696,
+       28
+      ],
+      [
+       1062,
+       696,
+       28
+      ],
+      [
+       1130,
+       696,
+       28
+      ]
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "String theory",
+     "at": 61.89,
+     "box": [
+      160,
+      110,
+      1600
+     ],
+     "size": 76,
+     "align": "center"
+    },
+    {
+     "text": "4",
+     "at": 61.66,
+     "box": [
+      183,
+      285,
+      360
+     ],
+     "size": 340,
+     "align": "center"
+    },
+    {
+     "text": "+ 6",
+     "at": 63.37,
+     "box": [
+      700,
+      285,
+      520
+     ],
+     "size": 340,
+     "align": "center",
+     "style": "color:#C8A050;"
+    },
+    {
+     "text": "= 10",
+     "at": 64.2,
+     "box": [
+      1250,
+      285,
+      600
+     ],
+     "size": 340,
+     "align": "center"
+    },
+    {
+     "text": "dimensions",
+     "at": 64.35,
+     "box": [
+      1250,
+      668,
+      600
+     ],
+     "size": 46,
+     "align": "center"
+    }
+   ]
+  }
+ ]
+}

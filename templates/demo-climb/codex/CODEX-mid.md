@@ -1,0 +1,2 @@
+Read CODEX-common.md first. The attached sheet shows one man at several ages and the pen technique. Draw him once more at about 62, clearly the same face but clearly OLDER than the third figure: receding short hair, full short grey beard drawn in open outline strokes, slightly fuller belly, a buttoned cardigan over a t-shirt, plain trousers, barefoot, standing upright facing us, arms at his sides.
+One single figure, head to feet, centred, 1024x1536, saved as sketches/mid.png. Clear bold outlines, only a little hatching.

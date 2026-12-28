@@ -1,0 +1,57 @@
+{
+ "_use": "He says how something grew in number.",
+ "_change": "start, title, stages (one picture per item), credit.",
+ "_keep": "Real pictures of the real things, counted out one by one.",
+ "type": "growth",
+ "start": "the first edition",
+ "title": "The Golden Bough",
+ "stages": [
+  {
+   "at": "the first edition",
+   "n": 2,
+   "text": "Two volumes",
+   "imgs": [
+    "img/1890-1.jpg",
+    "img/1890-2.jpg"
+   ]
+  },
+  {
+   "at": "it grew to three",
+   "n": 3,
+   "text": "Three volumes",
+   "imgs": [
+    "img/1900-1.jpg",
+    "img/1900-2.jpg",
+    "img/1900-3.jpg"
+   ]
+  },
+  {
+   "at": "it grew to a",
+   "n": 12,
+   "text": "12-volume set",
+   "sub": "Took a decade to publish",
+   "sub_at": "took a decade",
+   "imgs": [
+    "img/set-01.jpg",
+    "img/set-02.jpg",
+    "img/set-03.jpg",
+    "img/set-04.jpg",
+    "img/set-05.jpg",
+    "img/set-06.jpg",
+    "img/set-07.jpg",
+    "img/set-08.jpg",
+    "img/set-09.jpg",
+    "img/set-10.jpg",
+    "img/set-11.jpg",
+    "img/set-12.jpg"
+   ]
+  }
+ ],
+ "at": "the first edition",
+ "cover": [
+  180,
+  288
+ ],
+ "overlap": 40,
+ "credit": "The Golden Bough, 1890 covers (Royal College of Physicians of Edinburgh; Cornell University), 1900 title pages (University of Toronto), 12-volume set (Royal College of Physicians, London), Internet Archive, public domain"
+}

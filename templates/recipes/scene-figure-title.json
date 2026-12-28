@@ -1,0 +1,51 @@
+{
+ "_use": "He gives a character, or an idea with a drawing, its name.",
+ "_change": "start, title, at, lines, pictures; the +times of the later poses, so the last one lands on the end of the meaning.",
+ "_keep": "Starts in the centre and moves left by itself as the title arrives. centre = the x the drawing is built around. Scenery at half strength behind the person.",
+ "type": "scene",
+ "start": "this is the rex",
+ "title": "Rex Nemorensis",
+ "at": "rex",
+ "centre": 620,
+ "lines": [
+  {
+   "at": "the king of",
+   "text": "The king of the wood"
+  }
+ ],
+ "layers": [
+  {
+   "img": "img/tree-a.png",
+   "box": [
+    720,
+    830,
+    790
+   ],
+   "opacity": 0.5
+  },
+  {
+   "poses": [
+    {
+     "img": "img/rest-1.png"
+    },
+    {
+     "img": "img/rest-2.png",
+     "at": "+1.6"
+    },
+    {
+     "img": "img/rest-3.png",
+     "at": "+1.85"
+    },
+    {
+     "img": "img/rest-4.png",
+     "at": "+2.15"
+    }
+   ],
+   "box": [
+    500,
+    840,
+    640
+   ]
+  }
+ ]
+}

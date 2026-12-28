@@ -1,0 +1,109 @@
+{
+ "transcription": [
+  {
+   "text": " a",
+   "offsets": {
+    "from": 4600,
+    "to": 4800
+   }
+  },
+  {
+   "text": " flat",
+   "offsets": {
+    "from": 4850,
+    "to": 5050
+   }
+  },
+  {
+   "text": " world",
+   "offsets": {
+    "from": 5100,
+    "to": 5300
+   }
+  },
+  {
+   "text": " from",
+   "offsets": {
+    "from": 24940,
+    "to": 25140
+   }
+  },
+  {
+   "text": " the",
+   "offsets": {
+    "from": 25190,
+    "to": 25390
+   }
+  },
+  {
+   "text": " top",
+   "offsets": {
+    "from": 25440,
+    "to": 25640
+   }
+  },
+  {
+   "text": " one",
+   "offsets": {
+    "from": 35040,
+    "to": 35240
+   }
+  },
+  {
+   "text": " level",
+   "offsets": {
+    "from": 35290,
+    "to": 35490
+   }
+  },
+  {
+   "text": " up",
+   "offsets": {
+    "from": 35540,
+    "to": 35740
+   }
+  },
+  {
+   "text": " there",
+   "offsets": {
+    "from": 52400,
+    "to": 52600
+   }
+  },
+  {
+   "text": " are",
+   "offsets": {
+    "from": 52650,
+    "to": 52850
+   }
+  },
+  {
+   "text": " four",
+   "offsets": {
+    "from": 52900,
+    "to": 53100
+   }
+  },
+  {
+   "text": " and",
+   "offsets": {
+    "from": 61640,
+    "to": 61840
+   }
+  },
+  {
+   "text": " six",
+   "offsets": {
+    "from": 61890,
+    "to": 62090
+   }
+  },
+  {
+   "text": " more",
+   "offsets": {
+    "from": 62140,
+    "to": 62340
+   }
+  }
+ ]
+}

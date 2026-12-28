@@ -1,0 +1,176 @@
+{
+ "_use": "Two levels: things in the lower one, a person in the upper one, something coming down through them.",
+ "_change": "start, texts, the drawings on the lower level, the house (whatever he names).",
+ "_keep": "Drawings at full strength, never ghosted. Light enters at the shoulders and leaves under the feet, never across face or legs. The thing turns gold as the light arrives (ink.py --gold).",
+ "type": "geo",
+ "start": "one level up",
+ "title": "Standing in the fourth",
+ "set": {
+  "el": 11,
+  "az": 0,
+  "k": 100,
+  "cx": 1050,
+  "cy": 824,
+  "hx": 6.6,
+  "hy": 1.7,
+  "grid": 0,
+  "h2": 3.82,
+  "bx": 1050,
+  "b0": 34,
+  "b1": 553
+ },
+ "moves": [
+  [
+   "sheet",
+   1,
+   "+0.02",
+   0.8,
+   "sine.inOut"
+  ],
+  [
+   "sheet2",
+   1,
+   "+4.96",
+   0.7,
+   "sine.inOut"
+  ],
+  [
+   "beam",
+   1,
+   "+13.36",
+   1.1,
+   "sine.inOut"
+  ]
+ ],
+ "layers": [
+  {
+   "img": "img/room.png",
+   "box": [
+    640,
+    824,
+    330
+   ],
+   "draw": {
+    "at": "+1.66",
+    "dur": 1.0
+   },
+   "dim": {
+    "at": "+7.71",
+    "to": 0
+   }
+  },
+  {
+   "img": "img/bankcard.png",
+   "box": [
+    1040,
+    824,
+    250
+   ],
+   "draw": {
+    "at": "+2.71",
+    "dur": 0.95
+   },
+   "dim": {
+    "at": "+7.71",
+    "to": 0
+   }
+  },
+  {
+   "img": "img/couple.png",
+   "box": [
+    1430,
+    824,
+    330
+   ],
+   "draw": {
+    "at": "+3.96",
+    "dur": 1.0
+   },
+   "dim": {
+    "at": "+7.71",
+    "to": 0
+   }
+  },
+  {
+   "img": "img/house.png",
+   "box": [
+    1050,
+    824,
+    270
+   ],
+   "draw": {
+    "at": "+10.41",
+    "dur": 0.9
+   }
+  },
+  {
+   "img": "img/house-gold.png",
+   "box": [
+    1050,
+    824,
+    270
+   ],
+   "draw": {
+    "at": "+14.01",
+    "dur": 1.3
+   }
+  },
+  {
+   "img": "img/person-1.png",
+   "box": [
+    1050,
+    450,
+    362
+   ],
+   "draw": {
+    "at": "+5.31",
+    "dur": 0.9
+   },
+   "until": "+12.91"
+  },
+  {
+   "poses": [
+    {
+     "img": "img/person-2.png",
+     "at": "+12.91"
+    },
+    {
+     "img": "img/person-3.png",
+     "at": "+13.11"
+    },
+    {
+     "img": "img/person-4.png",
+     "at": "+13.36"
+    }
+   ],
+   "box": [
+    1050,
+    450,
+    362
+   ],
+   "at": "+12.91"
+  }
+ ],
+ "texts": [
+  {
+   "text": "The third dimension",
+   "at": "+0.69",
+   "box": [
+    110,
+    758,
+    300
+   ],
+   "size": 40
+  },
+  {
+   "text": "The fourth",
+   "at": "+6.03",
+   "box": [
+    110,
+    404,
+    300
+   ],
+   "size": 40
+  }
+ ]
+}

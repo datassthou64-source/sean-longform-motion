@@ -1,0 +1,48 @@
+{
+ "duration": 60.63,
+ "words": "words.json",
+ "cards": [
+  {
+   "type": "term",
+   "start": "this is the rex",
+   "title": "Rex Nemorensis",
+   "at": "rex",
+   "lines": [
+    {
+     "at": "the king of",
+     "text": "The king of the wood"
+    }
+   ]
+  },
+  {
+   "type": "callouts",
+   "start": "and at the temple",
+   "img": "img/philae-relief.png",
+   "ink": true,
+   "title": "An island temple in Egypt",
+   "at": "an island",
+   "credit": "Relief at Philae, from E. A. Wallis Budge, Egyptian Ideas of the Future Life · public domain",
+   "points": [
+    {
+     "at": "osiris and",
+     "text": "Osiris",
+     "point": [
+      0.72,
+      0.625
+     ],
+     "label_y": 0.54
+    },
+    {
+     "at": "the ears",
+     "text": "Ears of grain",
+     "sub": "Sprouting from his body",
+     "point": [
+      0.8,
+      0.39
+     ],
+     "label_y": 0.36
+    }
+   ]
+  }
+ ]
+}

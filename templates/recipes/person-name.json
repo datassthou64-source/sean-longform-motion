@@ -1,0 +1,22 @@
+{
+ "_use": "He introduces a real person.",
+ "_change": "start, img, box, title, at, lines, credit.",
+ "_keep": "Same move as object-name.",
+ "type": "facts",
+ "start": "the author is",
+ "img": "img/frazer.jpg",
+ "box": [
+  500,
+  625
+ ],
+ "title": "James George Frazer",
+ "at": "james george",
+ "size": 88,
+ "credit": "James George Frazer, contemporary photograph, Wikimedia Commons · public domain",
+ "lines": [
+  {
+   "at": "a scottish",
+   "text": "A Scottish anthropologist"
+  }
+ ]
+}

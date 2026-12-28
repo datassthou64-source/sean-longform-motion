@@ -1,0 +1,64 @@
+{
+ "duration": 30.03,
+ "words": "words.json",
+ "climb": {
+  "cues": {
+   "point": "point",
+   "pull": "pull",
+   "line": "line",
+   "first": "first",
+   "forward": "walk",
+   "backward": "backward",
+   "widen": "widen",
+   "flat": "flat",
+   "tilt": "what",
+   "depth": "depth",
+   "time": "time",
+   "past": "past",
+   "present": "present",
+   "future": "future",
+   "string": "single",
+   "bar": "progress",
+   "fifth": "fifth",
+   "tree": "massive",
+   "choice": "choice"
+  }
+ },
+ "cards": [
+  {
+   "type": "climb",
+   "start": 0.0,
+   "title": "0D point"
+  },
+  {
+   "type": "climb",
+   "start": 3.3784,
+   "title": "1D line"
+  },
+  {
+   "type": "climb",
+   "start": 8.1748,
+   "title": "1D walk forward or backward"
+  },
+  {
+   "type": "climb",
+   "start": 10.4271,
+   "title": "2D flat surface"
+  },
+  {
+   "type": "climb",
+   "start": 13.8472,
+   "title": "3D depth"
+  },
+  {
+   "type": "climb",
+   "start": 18.018,
+   "title": "4D time"
+  },
+  {
+   "type": "climb",
+   "start": 24.5662,
+   "title": "5D tree of choices"
+  }
+ ]
+}

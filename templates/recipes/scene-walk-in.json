@@ -1,0 +1,155 @@
+{
+ "_use": "He describes a place and someone doing something in it.",
+ "_change": "start; the scenery pictures and the pose pictures; the phrases in draw.at (the words that name the scenery). Move the +times so he enters on the word that names him and acts on the word that names the action.",
+ "_keep": "Order: far scenery, ground, person, near scenery. Scenery dims as he enters. 0.3 s per step, ease none. Two in-between poses before he faces us.",
+ "type": "scene",
+ "start": 0,
+ "layers": [
+  {
+   "img": "img/lake.png",
+   "box": [
+    960,
+    620,
+    410
+   ],
+   "draw": {
+    "at": "+0",
+    "dur": 1.6
+   },
+   "dim": {
+    "at": "+4.6",
+    "to": 0.35
+   }
+  },
+  {
+   "img": "img/ground.png",
+   "box": [
+    960,
+    865,
+    290
+   ],
+   "draw": {
+    "at": "a sacred",
+    "dur": 1.2
+   },
+   "dim": {
+    "at": "+4.6",
+    "to": 0.5
+   }
+  },
+  {
+   "poses": [
+    {
+     "img": "img/walk-1.png",
+     "at": "+4.62"
+    },
+    {
+     "img": "img/walk-2.png",
+     "at": "+4.92"
+    },
+    {
+     "img": "img/walk-3.png",
+     "at": "+5.22"
+    },
+    {
+     "img": "img/walk-4.png",
+     "at": "+5.52"
+    },
+    {
+     "img": "img/walk-1.png",
+     "at": "+5.82"
+    }
+   ],
+   "box": [
+    850,
+    825,
+    520
+   ],
+   "at": "+4.62",
+   "until": "+6.12",
+   "move": {
+    "from": -500,
+    "at": "+4.62",
+    "dur": 1.5,
+    "ease": "none"
+   }
+  },
+  {
+   "poses": [
+    {
+     "img": "img/turn-1.png",
+     "at": "+6.12"
+    },
+    {
+     "img": "img/turn-2.png",
+     "at": "+6.32"
+    }
+   ],
+   "box": [
+    912,
+    825,
+    590
+   ],
+   "at": "+6.12",
+   "until": "+6.52"
+  },
+  {
+   "poses": [
+    {
+     "img": "img/sword-1.png",
+     "at": "+6.52"
+    },
+    {
+     "img": "img/sword-2.png",
+     "at": "+6.68"
+    },
+    {
+     "img": "img/sword-3.png",
+     "at": "+6.86"
+    },
+    {
+     "img": "img/sword-4.png",
+     "at": "+7.06"
+    }
+   ],
+   "box": [
+    950,
+    825,
+    612
+   ],
+   "at": "+6.52"
+  },
+  {
+   "img": "img/tree-a.png",
+   "box": [
+    390,
+    830,
+    770
+   ],
+   "draw": {
+    "at": "a sacred",
+    "dur": 1.5
+   },
+   "dim": {
+    "at": "+5.2",
+    "to": 0.5
+   }
+  },
+  {
+   "img": "img/tree-b.png",
+   "box": [
+    1540,
+    830,
+    770
+   ],
+   "draw": {
+    "at": "+2.85",
+    "dur": 1.5
+   },
+   "dim": {
+    "at": "+5.2",
+    "to": 0.5
+   }
+  }
+ ]
+}

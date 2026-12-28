@@ -1,0 +1,3 @@
+Read CODEX-common.md first. The attached sheets show one character walking to the right in a crouch, and the same man standing facing us. Make one sheet of the in-between poses: sketches/king-turn.png, 1536x1024, exactly two full-length figures side by side, wide clear white space between and around them, same man, same clothes, cloak, wreath and scabbard, same drawing scale, feet on one common baseline, no floor line.
+Left figure: he has stopped walking and is half risen, body in three-quarter view turning towards us, knees still a little bent, empty hands coming in, eyes on us.
+Right figure: almost upright, body nearly facing us, feet apart, right hand reaching for the sword hilt at his belt.

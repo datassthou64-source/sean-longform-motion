@@ -1,0 +1,43 @@
+{
+ "_change": "climb.cues: the words he says for each step. climb.names: the word beside each step on the scale, from what he says. One card per line of his, start = where that line begins; one card is fine too.",
+ "_keep": "the order of the cues, the timing built around them, the drawings",
+ "_note": "climb goes at the top level of cards.json, the cards into cards. Part of the climb: references/climb.md",
+ "climb": {
+  "cues": {
+   "point": "point",
+   "pull": "pull",
+   "line": "line",
+   "first": "first",
+   "forward": "walk",
+   "backward": "backward",
+   "widen": "widen",
+   "flat": "flat",
+   "tilt": "what",
+   "depth": "depth",
+   "time": "time",
+   "past": "past",
+   "present": "present",
+   "future": "future",
+   "string": "single",
+   "bar": "progress",
+   "fifth": "fifth",
+   "tree": "massive",
+   "choice": "choice"
+  },
+  "names": [
+   "Point",
+   "Line",
+   "Flat surface",
+   "Depth",
+   "Time",
+   "Choice"
+  ]
+ },
+ "cards": [
+  {
+   "type": "climb",
+   "start": 0,
+   "title": "0D to 5D"
+  }
+ ]
+}

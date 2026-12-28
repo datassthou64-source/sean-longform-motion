@@ -1,0 +1,63 @@
+{
+ "_use": "He names a place, then says what is there.",
+ "_change": "start, title, map.data (make_map.py), map.point (longitude, latitude), map.text, visual, points, credit. Leave out grain unless something in the picture grows.",
+ "_keep": "Wide map, one slow zoom to the country, spot marked on its name, map eases left as the visual draws itself. Leave about 3 s between start and visual.at.",
+ "type": "place",
+ "start": "and at the temple",
+ "title": "An island temple in Egypt",
+ "at": "an island",
+ "map": {
+  "data": "img/egypt.json",
+  "point": [
+   32.884,
+   24.025
+  ],
+  "at": "in filie",
+  "text": "Philae",
+  "wide": 100,
+  "dur": 2.2
+ },
+ "visual": {
+  "img": "img/relief.png",
+  "at": "a relief",
+  "dur": 1.1,
+  "box": [
+   650,
+   290,
+   780
+  ],
+  "grain": {
+   "at": "the ears",
+   "x": [
+    0.93,
+    0.26
+   ],
+   "count": 28,
+   "below": 0.3,
+   "top": 0.3,
+   "stagger": 0.06
+  }
+ },
+ "points": [
+  {
+   "at": "osiris",
+   "text": "Osiris",
+   "point": [
+    0.72,
+    0.65
+   ],
+   "label_y": 0.66
+  },
+  {
+   "at": "ears of",
+   "text": "Ears of grain",
+   "sub": "Sprouting from his body",
+   "point": [
+    0.9,
+    0.36
+   ],
+   "label_y": 0.42
+  }
+ ],
+ "credit": "Philae scene redrawn from the engraving in E. A. Wallis Budge, Egyptian Ideas of the Future Life (public domain) · Map: Natural Earth"
+}

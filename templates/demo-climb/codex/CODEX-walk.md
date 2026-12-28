@@ -1,0 +1,4 @@
+Read CODEX-common.md first. The attached sheet shows the CHARACTER and the pen technique: draw exactly this same young man (same curly hair, face, t-shirt, trousers, barefoot).
+One sheet, 1536x1024, saved as sketches/walk.png: FOUR full-length figures side by side in strict SIDE VIEW (profile), all walking to the RIGHT, same height and scale, heads level, feet on one common baseline, wide clear white space between figures, no floor line, nothing touching a picture edge or another figure.
+A normal relaxed walk cycle: (1) heel contact, right leg forward, left leg back, arms swinging opposite, (2) passing, standing on the right leg, left foot lifted beside it, (3) heel contact, left leg forward, right leg back, (4) passing, standing on the left leg, right foot lifted beside it.
+Clear bold outlines, only a little hatching, because it is shown small. Hair is loose curls in outline, not solid black.
