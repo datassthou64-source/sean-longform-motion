@@ -17,6 +17,7 @@ description: Build motion graphics for Sean's long-form YouTube videos (HyperFra
 3. **Show it, two ways.**
    - **A real thing** (book, person, artifact, place): the actual one, fetched online. The real book cover, not its title alone; the real volumes, not drawn bars; a map when he names a place.
    - **A scene, an action or an idea:** a pen drawing of exactly what he is saying (`scene`), light lines on soil, never faded at the edges: every tree and figure is drawn whole. This is the look of the Larsen reference and the default when a card would otherwise be words only. A drawing never stands in for a real object, and never claims to be one.
+   - **One viewpoint per scene, feet on the floor, true sizes:** in a flat side-view room, people and furniture are drawn exactly from the side, both soles and all chair legs on the floor line, props at their real size next to the person. `ink.py --cols` can rub out soles on a sheet without a floor line: check the feet.
 4. **How things move.** An object lands in the centre, then eases left as its name appears (book, portrait, drawing). Text and pointers arrive in 0.25 to 0.6 s; a move takes 0.65 to 0.8 s; a drawing drawing itself 1 to 1.6 s; a map zoom about 2.2 s. No bounce. A flat drawing that only swaps is not enough.
 5. **His words.** On-screen text comes from what he says. Fix spelling of names, never the claim. A name, date or label he doesn't say needs a source and a mention to the user.
 6. Everything stays above y = 870, because his captions sit below it.
