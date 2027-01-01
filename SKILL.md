@@ -12,7 +12,7 @@ description: Build motion graphics for Sean's long-form YouTube videos (HyperFra
 **First use on a computer:** run `bash scripts/setup.sh` from this folder (it says what is missing), then `.venv/bin/python scripts/selftest.py`. Do this yourself, without asking, if `.venv` does not exist.
 
 ## Rules
-1. **Move for a reason, then hold.** Lively is wanted; endless motion is not. So: things draw themselves, walk in, zoom to a place or make room on his words, once, easing in and out, and then stay still. No flickering paper, drift, floating, breathing or looping. The background is a still image.
+1. **Move for a reason, then hold.** Lively is wanted; endless motion is not. So: things draw themselves, walk in, zoom to a place or make room on his words, once, easing in and out, and then stay still. No flickering paper, drift, floating, breathing or looping. One exception: waves and vibrations keep travelling to the last frame, driven by the timeline; `still_check.py` then names those cards. The background is a still image.
 2. **Everything sits on his background.** Dark soil on every card, seen around every picture. No full-screen paintings or photos: the build refuses them. `"ground": "bone"` (light) only for a video without captions, when the user asks.
 3. **Show it, two ways.**
    - **A real thing** (book, person, artifact, place): the actual one, fetched online. The real book cover, not its title alone; the real volumes, not drawn bars; a map when he names a place.
