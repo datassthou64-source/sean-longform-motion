@@ -20,8 +20,9 @@ description: Build motion graphics for Sean's long-form YouTube videos (HyperFra
    - **One viewpoint per scene, feet on the floor, true sizes:** in a flat side-view room, people and furniture are drawn exactly from the side, both soles and all chair legs on the floor line, props at their real size next to the person. `ink.py --cols` can rub out soles on a sheet without a floor line: check the feet.
 4. **How things move.** An object lands in the centre, then eases left as its name appears (book, portrait, drawing). Text and pointers arrive in 0.25 to 0.6 s; a move takes 0.65 to 0.8 s; a drawing drawing itself 1 to 1.6 s; a map zoom about 2.2 s. No bounce. A flat drawing that only swaps is not enough.
 5. **His words.** On-screen text comes from what he says. In a sentence or list, the plain text font for the sentence and the bold headline font only for the important words. Fix spelling of names, never the claim. A name, date or label he doesn't say needs a source and a mention to the user.
-6. Everything stays above y = 870, because his captions sit below it.
-7. **No source line on screen.** Keep `credit` in cards.json: it goes to `CREDITS.txt` for the YouTube description.
+6. **Named = shown, and never long without a picture.** Every place, people, group, object, symbol or number relation the speaker names gets its picture on that word. Read every stretch of 35 s or more with only the speaker on screen word by word before export; leave it bare only if nothing in it can be shown. Each picture sits on the words that name it, never on a neighbouring claim about a group of people.
+7. Everything stays above y = 870, because his captions sit below it.
+8. **No source line on screen.** Keep `credit` in cards.json: it goes to `CREDITS.txt` for the YouTube description.
 
 ## Pick the type
 | He is... | Type | What happens |
